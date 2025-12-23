@@ -18,8 +18,8 @@
 - **Division:** B
 - **Roll No:** 16
 - **Batch:** B1
-- **Institution:** [Your College/University Name]
-- **Academic Year:** 2024-2025
+- **Institution:** Pimpri Chinchwad University
+- **Academic Year:** 2025-2026
 
 ---
 
@@ -192,24 +192,6 @@ blackjack-simulator/
     └── strategy_guide.md
 ```
 
----
-
-## 📸 Screenshots
-
-### Game Start
-*Coming Soon - Screenshot of the initial game screen*
-
-### Gameplay
-*Coming Soon - Screenshot showing an active game with cards displayed*
-
-### Win Screen
-*Coming Soon - Screenshot of a winning hand*
-
-### Gambling Awareness Message
-*Coming Soon - Screenshot showing the educational awareness message*
-
----
-
 ## 🎓 Learning Outcomes
 
 By playing this simulator, users will:
@@ -314,7 +296,7 @@ You are free to:
 ## 🙏 Acknowledgments
 
 - Inspired by traditional casino Blackjack rules
-- Created for educational purposes at [Your Institution Name]
+- Created for educational purposes at Pimpri Chinchwad University
 - Thanks to the Python community for excellent documentation
 - Special thanks to gambling awareness organizations
 - ASCII art inspired by terminal gaming enthusiasts
@@ -324,10 +306,8 @@ You are free to:
 ## 📧 Contact
 
 **Prathamesh Chaumwal**
-- 📧 Email: prathamesh.chaumwal@example.com
-- 🐙 GitHub: [@prathameshchaumwal](https://github.com/your-username)
-- 💼 LinkedIn: [Prathamesh Chaumwal](https://linkedin.com/in/yourprofile)
-- 🎓 Division B | Roll No: 16 | Batch B1
+- 🐙 GitHub: [@prathameshchaumwal](https://github.com/KAISER-bmr)
+- 💼 LinkedIn: [Prathamesh Chaumwal]([https://linkedin.com/in/yourprofile](https://www.linkedin.com/in/prathamesh-chaumwal-168512375/overlay/about-this-profile/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base%3BGJZDspcJRFqT%2F%2FzXclLWZQ%3D%3D))
 
 **For Project Queries:**
 - Open an issue on GitHub
